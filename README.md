@@ -21,5 +21,5 @@
 Java | Python | HTML | CSS | SQL | Git | GitHub
 
 📫 Connect with me:
-LinkedIn: Your LinkedIn URL
-Email: your email
+LinkedIn: arya-jadhav-281130404 
+Email: aaryajadhav014@gmail.com
